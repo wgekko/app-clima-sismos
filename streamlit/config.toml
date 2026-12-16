@@ -1,0 +1,37 @@
+[server]
+enableStaticServing = true
+
+[theme]
+# 💼 PALETA EJECUTIVA FINANCIERA (CORPORATE / FINANCIAL DARK MODE) 💼
+primaryColor = "#0052CC"             # Azul corporativo institucional (Atlassian/Bloomberg Blue)
+backgroundColor = "#0F172A"          # Azul pizarra muy oscuro (Slate-900) - Elegancia gerencial
+secondaryBackgroundColor = "#1E293B" # Azul grisáceo refinado (Slate-800) - Tarjetas y módulos
+textColor = "#f8ea24"                # Blanco hueso de alta legibilidad (Slate-50)
+linkColor = "#38BDF8"                # Azul cian financiero (Sky-400)
+borderColor = "#334155"              # Gris metalizado sutil (Slate-700)
+showWidgetBorder = true
+baseRadius = "0.375rem"              # Bordes limpios, sobrios y estructurados
+font = "Inter"                       # Tipografía estándar ejecutiva
+headingFont = "Inter"                # Jerarquía institucional limpia
+codeFont = "JetBrainsMono"           # Tipografía para claves e IDs de auditoría
+codeBackgroundColor = "#1E293B"      # Fondo oscuro técnico distintivo
+
+showSidebarBorder = true
+
+# Paleta cromática para gráficos de Inteligencia de Negocio y Finanzas
+chartCategoricalColors = [
+  "#0052CC",  # Azul institucional principal
+  "#0EA5E9",  # Azul financiero brillante
+  "#10B981",  # Verde superávit / ingresos
+  "#F59E0B",  # Ámbar advertencia / riesgo medio
+  "#EF4444",  # Rojo déficit / anomalía crítica
+  "#6366F1",  # Índigo corporativo
+  "#8B5CF6",  # Púrpura gerencial
+  "#06B6D4",  # Cian analítico
+  "#3B82F6",  # Azul cobalto
+  "#64748B"   # Gris analítico secundario
+]
+
+[theme.sidebar]
+backgroundColor = "#1E293B"          # Fondo de barra lateral refinado (Slate-800)
+secondaryBackgroundColor = "#0F172A" # Subsecciones laterales contrastadas (Slate-900)
