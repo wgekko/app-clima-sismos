@@ -137,3 +137,21 @@ Aplicación web interactiva desarrollada en **Streamlit** para evaluar y visuali
 ## Aviso Metodológico
 
 Esta herramienta tiene fines educativos, exploratorios y de análisis técnico. Los índices convectivos y proyecciones LSTM no reemplazan los alertas meteorológicos oficiales emitidos por el **Servicio Meteorológico Nacional (SMN)**, ni los cálculos probabilísticos de Gutenberg-Richter constituyen predicciones deterministas de sismos puntuales (información oficial disponible en el **INPRES**).
+
+
+video demo version avanzada
+
+
+
+https://github.com/user-attachments/assets/7ba2d663-3f38-48d1-b5e3-625b6a6cd70a
+
+
+
+demo version v2
+
+
+
+https://github.com/user-attachments/assets/af93bb1a-5b14-4dac-a567-ab19b64f4834
+
+
+
